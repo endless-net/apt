@@ -4,42 +4,42 @@ Hash: SHA256
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Mon, 30 Nov 2026 19:44:51 +0000
+Date: Mon, 30 Nov 2026 21:15:25 +0000
 Description: UNNG APT repository
 Label: UNNG
 Origin: UNNG
 Suite: stable
 MD5Sum:
- c1a6ba7ca60c33126715a0370a589577             1247 main/binary-amd64/Packages
- 9802dbd9e634404e4853f5792e812ddb              691 main/binary-amd64/Packages.gz
+ 6f18630127077bf5f000fa99c40d894b             1247 main/binary-amd64/Packages
+ 41ef5867a3c8a07b9b199b8c12582439              692 main/binary-amd64/Packages.gz
  2dbfa1c90a20ad0bf2715299daed4742             1173 main/binary-arm64/Packages
  757bb5f94e14b274d8a1336ebd3dd2b8              660 main/binary-arm64/Packages.gz
 SHA1:
- bcc7d129720fa87ba1d39ca38d73339fc946860b             1247 main/binary-amd64/Packages
- 6254535aff8f8520aa87ee282308a543191c51f8              691 main/binary-amd64/Packages.gz
+ 8a3f3807e950523588e696e8ff134d591361f3c1             1247 main/binary-amd64/Packages
+ 477f4605880cc55cb62751497c836f7d6af168bf              692 main/binary-amd64/Packages.gz
  ddc6fb5d636459d46960ff472b1f4ab62f1c7a76             1173 main/binary-arm64/Packages
  0dc45a0a631de3434afe2bbd46aea6ea2c522b02              660 main/binary-arm64/Packages.gz
 SHA256:
- 2c200e5cad1b1ec8260dc3b838363f1ba23d4b7c1a81b3804422c9f6a2fee0b7             1247 main/binary-amd64/Packages
- 40ed29c7855dcdc23ecc8f6ced72ab2c724a2df5622d4a0fe138111b8d27c66a              691 main/binary-amd64/Packages.gz
+ 0ee661c9ed5eb39817f5b697d09281ecbb084e7b59d49d73b387829401bb59de             1247 main/binary-amd64/Packages
+ c5d9fd682036184e916e7324d01a3044492ad30f4476f0d2d2fe2cf154db830c              692 main/binary-amd64/Packages.gz
  7ee3610feaf4e9c3715a552ece728707430c75284d36c73bcc063af9d510f7e0             1173 main/binary-arm64/Packages
  8eed34c969983761fb8d9f3e1771d4a28aaa6f3e520923c57b6d8cc4f621d355              660 main/binary-arm64/Packages.gz
 SHA512:
- 5da6a8694b3043fb96fa5f54804a142a9dd41e4e9257d1618aa8208324eb54775eb7864541fc7c9417675c2998a2db8f40bd900dc99cf3107b999760b7833885             1247 main/binary-amd64/Packages
- 9fdb46b605c9bb241c1039201285a824a0b6fb23df273bc036a9cdc9813c16d40a2e6ede3f0038615c633c3950dd21bd6b8f675337c886dc3de03181db5c61e4              691 main/binary-amd64/Packages.gz
+ ca06deb684bba1584a5cda43b3fab56eb962a58b0fee78af1b1f91e7cedb06ef2188cb65b11d30024368220547dedc4d11d18a3f5ebb7427f7c666c0c25915ca             1247 main/binary-amd64/Packages
+ 9768c7cf3ccd0c487fa45ca3857f95819bad745505fdad5dfc000299cde8434ba89cad4877992088761fa3619fd1100b19a77317cd25ad001f55b90994c93e7e              692 main/binary-amd64/Packages.gz
  5a6ff498b8e847c2b068194a62cbbd08a7b57b1e920fb19ff0183d217380e401190eec881c1e02e364c0a32c21e8a12ea8748848a0ac09965b988893fb0500d5             1173 main/binary-arm64/Packages
  65fda30add92ee737b6e5ed551dfc518f47760de1a75a2991fbd014a638127237f9041573c481c6ca6f1aa6362c24e8ec03c116d6307dd07243e2cc2abb6aacb              660 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEbUrLMEks1kwNve6akBBH7duFakgFAmsN0jMACgkQkBBH7duF
-akjSNgv/R503LbvenVw++G2oTJ0SdxpeCJ+iL8xuoWPijgL+tMH6sXppGtrIn3nR
-JB1om6BKt6CQ+Kpzlh+N8lVBbdAs7jB9DxZZ1lTmwNlUJzzTPVv9+itgfPHR2tYI
-qTjPhqKmCfE4ZM9rYXj12IZyeAa+CtvucSKcLuZ28uAHoglTIWp19LhTAXvnV7CT
-q32HVD88D/+dYZfpmy5X6R+h8kLeNFhvTzzHBd3Gp27MpjxR0jgI1RtEP66LTrNg
-g1L56V30NX5AHMItTl6X8vLUwiBKDDLsbQE14055DKmz6tgL0ULWSaP7dMwuUnQ2
-B0Xwl2tp6HsNqsZuXUfYcfNY+V6ODV03dEnBSLIreAihGL417E4Ynh2oqykDZpyx
-Yk0f0Qrr8zL8UnOgoKleJKWScgWSbtn+Hn4MNDH7cYIATfmSfNeKvRb4vvmy1Clr
-+mKy6mo9Q/OY5z8jKH//S4q5/85AJ9LeCnQmhX21J5kl6X7QiOwNZ5iW/IF3wYPY
-yz4lfV5U
-=Ahw3
+iQGzBAEBCAAdFiEEbUrLMEks1kwNve6akBBH7duFakgFAmsN520ACgkQkBBH7duF
+akj+Cwv/Q75voJorsdI5r4toJl05y40ccIiNhIwTXjtG9C9cscOmjaL8BfdoqOjW
+XZ4mhnklWEaUQ8nik38LzMJmSUHIMRieL9bVr1DGCX09KwuwzS6XEfFtqxLRI8iX
+JovHGwnqH22SXXucb93nioGcAnkLXiX7IO++ytgzWX2G8VGMfU4z9u+6OPxerQUB
+H0e4oiAQtS3iNxoxPzm4E1+4+zAuYKcGsVNvrB754Wk6sE/OsjZwbSXbVOxCVhIS
+YPwMIQZduGUWdqxjsuwS5IMkA6sULVROQfXXaQP+VdPOFZN2+cU0kwnas+44ZZSQ
+56YCwIFVwa9k2KvqZG/I2zSA49mh0v4Wr9wWSDD6eg4D022kz1sb3gfx72TDozrI
+NNdENiWrhMyyzPM3ebkUb14uTo/vf0V9ZfihR5U8QBHyxwdtNQvEyeyJ/e8Xz6ev
+BqFlSqmOjbbjKgS7bqxZbIw0x7ghRBkN8M/5Et9UxUICcegsGmRb7Za6e5B1kn+0
+isRq7zX0
+=O7ZH
 -----END PGP SIGNATURE-----
