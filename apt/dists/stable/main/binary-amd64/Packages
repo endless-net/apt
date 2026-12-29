@@ -1,14 +1,14 @@
 Package: endlessnet-client
-Version: 0.45.0
+Version: 0.46.0
 Architecture: amd64
 Maintainer: EndlessNet <support@endlessnet.ru>
 Depends: systemd, libpam-systemd, init-system-helpers, iproute2, nftables, iptables, ca-certificates
 Provides: endlessnet-client-linux-runtime
-Filename: pool/main/e/endlessnet-client/endlessnet-client_0.45.0_amd64.deb
-Size: 32527254
-MD5sum: 1bb707c24bb6bd43e466836fa78951c1
-SHA1: 4ecb1c19fab759a8bcb7ea9adca98e8093650959
-SHA256: c0d0064bf37525547bc178eec782cea9ab6b464230367783110e133a441fb689
+Filename: pool/main/e/endlessnet-client/endlessnet-client_0.46.0_amd64.deb
+Size: 32558632
+MD5sum: 040a7b65a7f0ff43439a0ae18b9eac05
+SHA1: bf35c378f22ccdf38f1bf2f25cd5c575d0228eb9
+SHA256: 0bc7f03bf7eecbb2537811c25f7639dd14aaf9020a62bebbec462cf44315117b
 Section: net
 Priority: optional
 Description: EndlessNet headless Client for Ubuntu
